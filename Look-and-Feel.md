@@ -61,13 +61,31 @@ For JavaFX Desktop and Android, we will work with **5 views**: *Login*, *Waiting
 
 #### Dark Mode
 - **Login**
+<img width="863" height="462" alt="Android Dark Login View" src="https://github.com/user-attachments/assets/243dd616-d168-4425-b8c8-434e7ab546ea" />
+
 - **Waiting**
+<img width="853" height="463" alt="Android Dark Waiting View" src="https://github.com/user-attachments/assets/1136af11-806d-430e-8dee-e07361bf1d4a" />
+
 - **Countdown**
+<img width="857" height="465" alt="Android Dark Countdown View" src="https://github.com/user-attachments/assets/6116e8be-ce60-46ff-958d-fff7bc246a71" />
+
 - **Play**
+<img width="860" height="464" alt="Android Dark Play View" src="https://github.com/user-attachments/assets/2615ae39-a0ce-48d7-877a-7e8cf377b369" />
+
 - **Rankings**
+<img width="859" height="460" alt="Android Dark Rankings View" src="https://github.com/user-attachments/assets/8ca8b530-1bd5-4169-b3aa-49cb403a9f3c" />
+
 
 For Raspberry Pi, we will work with these views: Init, Countdown, Play, Endgame
 - **Init**
+<img width="466" height="463" alt="Raspberry Init View" src="https://github.com/user-attachments/assets/0cd31e92-17d8-4b11-b3ae-c9f027f4253f" />
+
 - **Countdown**
+<img width="468" height="468" alt="Raspberry Countdown View" src="https://github.com/user-attachments/assets/79c46ac4-9bd5-4a11-bcc0-4b6c7aebf62d" />
+
 - **Play**
+<img width="469" height="465" alt="Raspberry Play View" src="https://github.com/user-attachments/assets/4924d10a-a38c-441e-9cfa-ece16b6b61df" />
+
 - **Endgame**
+<img width="463" height="459" alt="Raspberry Endgame View" src="https://github.com/user-attachments/assets/68cf5448-1e4a-4285-80fb-2ae829880d59" />
+
