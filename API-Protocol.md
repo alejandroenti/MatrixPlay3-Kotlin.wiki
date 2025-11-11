@@ -2,54 +2,41 @@
 
 ## SERVER CALLS
 
-- "salutation" {
+- "salutation": -> Initial message that server sends when a client connects (Broadcast)
 	- "value" : String -> "Hola"
-}
 
-- "clientsList" {
-	- "clients" : List<ClientData>
-}
+- "clientsList": -> List with all clients connected (Send after register a new client)
+	- "clients" : List<"ClientData">
 
-- "configuration" {
+- "configuration" -> Send Raspberry Pi configuration
 	- "value" : Configuration
-}
 
-- "countdown" {
+- "countdown": -> Send countdown message to all players (Broadcast)
 	- "value" : int
-}
 
-- "initialPosition" {
-	- "objects" : List<GameObject>
-}
+- "initialPosition": -> Send its initial positions to every client (Broadcast)
+	- "objects" : List<"GameObject">
 
-- "serverData" {
-	- "objects" : List<GameObject>
-}
+- "serverData": -> Send updated positions and values for gameobjects in Play Views (Broadcast)
+	- "objects" : List<"GameObject">
 
-- "goalScored" {
+- "goalScored": -> Send information about who has scored a goal
 	- "scoredBy" : String
-}
 
-- "ranking" {
-	- "value" : List<Ranking>
-}
+- "Ranking": -> Send a list of ranking client Android & Desktop has to show after ending a game
+	- "value" : List<"Ranking">
 
-- "changeBanner" {
+- "changeBanner": -> Indicates which banner Raspberry Pi has to show
 	- "banner" : String
-}
 
 ## CLIENT CALLS
 
-- "requestConfiguration" {
-	
-}
+- "requestConfiguration": -> Raspberry Pi demand its configuration to show URL server
 
-- "logClient" {
+- "register": -> Clients Desktop & Android send its register invitation to server
 	- "name" : String
-	- "type" : String -> "Android" | "Desktop" | Raspberri
+	- "type" : String -> "Android" | "Desktop" | "Raspberry"
 	- "avatar" : String
-}
 
-- "clientData" {
-	- "objects" : List<GameObject>
-}
+- "clientData": -> Send updates of pads to server
+	- "objects" : List<"GameObject">
