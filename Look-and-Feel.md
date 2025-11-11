@@ -75,7 +75,7 @@ For JavaFX Desktop and Android, we will work with **5 views**: *Login*, *Waiting
 - **Rankings**
 <img width="859" height="460" alt="Android Dark Rankings View" src="https://github.com/user-attachments/assets/8ca8b530-1bd5-4169-b3aa-49cb403a9f3c" />
 
-
+### Raspberry Pi
 For Raspberry Pi, we will work with these views: Init, Countdown, Play, Endgame
 - **Init**
 <img width="466" height="463" alt="Raspberry Init View" src="https://github.com/user-attachments/assets/0cd31e92-17d8-4b11-b3ae-c9f027f4253f" />
